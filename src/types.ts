@@ -1,6 +1,24 @@
 export type AccentStrategy = "cluster" | "scatter" | "connector" | "bleed" | "echo";
 
-export type ShapeKind = "circle" | "triangle" | "line" | "rect";
+/**
+ * Accent shape vocabulary. All entries except `line` map directly onto a
+ * foster-ts-shapes shape type; `line` is rendered as a thin rectangle so that
+ * every accent still goes through the shape engine.
+ *
+ * `rect` is retained as an alias for `square` for backwards compatibility.
+ */
+export type ShapeKind =
+  | "circle"
+  | "square"
+  | "rect"
+  | "rectangle"
+  | "triangle"
+  | "trapezoid"
+  | "octagon"
+  | "polygon"
+  | "oval"
+  | "blob"
+  | "line";
 
 export interface Canvas {
   width: number;

@@ -1,5 +1,7 @@
+import { generate } from "foster-ts-shapes";
+import type { GeneratorInput } from "foster-ts-shapes";
 import type { AccentConfig, AccentResult } from "./types.js";
-import { createRng } from "./rng.js";
+import { createRng, seedToU32 } from "./rng.js";
 import { normalizeConfig } from "./config/normalizeConfig.js";
 import { validateAccentConfig } from "./validation/configValidation.js";
 import { validateVocabulary } from "./validation/vocabularyValidation.js";
@@ -11,7 +13,7 @@ import { buildComplianceMetrics } from "./metrics/buildComplianceMetrics.js";
 import { validateComplianceMetrics } from "./validation/complianceValidation.js";
 import { buildFinalMetadata } from "./metadata/buildFinalMetadata.js";
 import { applyVocabulary } from "./style/applyVocabulary.js";
-import { serializeShape } from "./svg/serializeShape.js";
+import { toFosterShape } from "./svg/toFosterShape.js";
 
 export function generateAccent(config: AccentConfig): AccentResult {
   validateAccentConfig(config);
@@ -40,8 +42,14 @@ export function generateAccent(config: AccentConfig): AccentResult {
   validateComplianceMetrics(metrics);
   const metadata = buildFinalMetadata({ ...base, elements }, metrics, true);
 
-  const content = elements.map(serializeShape).join("\n");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${config.canvas.width}" height="${config.canvas.height}" viewBox="0 0 ${config.canvas.width} ${config.canvas.height}">\n${content}\n</svg>`;
+  // All shape geometry is delegated to foster-ts-shapes. This package never
+  // emits shape markup itself.
+  const input: GeneratorInput = {
+    seed: typeof config.seed === "number" ? config.seed : seedToU32(config.seed),
+    canvas: config.canvas,
+    shapes: elements.map(toFosterShape),
+  };
+  const { svg } = generate(input);
 
   return {
     svg,

@@ -3,7 +3,7 @@ export interface Rng {
   nextInt(maxExclusive: number): number;
 }
 
-function seedToU32(seed: number | string): number {
+export function seedToU32(seed: number | string): number {
   const source = String(seed);
   let hash = 2166136261;
   for (let i = 0; i < source.length; i += 1) {

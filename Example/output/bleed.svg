@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
-<line x1="-16.76" y1="0" x2="16.76" y2="0" transform="translate(0 380.83) rotate(221) scale(1.42)" stroke="#5BC0BE" stroke-width="1.01" opacity="0.29" />
-<rect x="-15.59" y="-15.59" width="31.19" height="31.19" transform="translate(1200 171.8) rotate(118) scale(1.29)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.98" opacity="0.35" />
-<polygon points="0,-15.44 15.44,15.44 -15.44,15.44" transform="translate(42.67 0) rotate(150) scale(0.84)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.62" opacity="0.21" />
-<circle cx="0" cy="0" r="16.26" transform="translate(908.42 800) rotate(216) scale(1.09)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.85" opacity="0.35" />
-<line x1="-11.35" y1="0" x2="11.35" y2="0" transform="translate(0 413.29) rotate(140) scale(0.94)" stroke="#5BC0BE" stroke-width="1.82" opacity="0.34" />
+  <rect id="s1509338659-rectangle-0" data-accent-id="bleed-0" data-strategy="bleed" data-role="support" data-shape="line" data-index="0" x="-23.768782" y="380.327217" width="47.537563" height="1.013592" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.013592" opacity="0.291632" transform="rotate(221, 0, 380.8340126648545)"/>
+  <rect id="s1509338659-square-1" data-accent-id="bleed-1" data-strategy="bleed" data-role="support" data-shape="rect" data-index="1" x="1179.822382" y="151.621823" width="40.355235" height="40.355235" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.982935" opacity="0.347461" transform="rotate(118, 1200, 171.7994401231408)"/>
+  <polygon id="s1509338659-triangle-2" data-accent-id="bleed-2" data-strategy="bleed" data-role="support" data-shape="triangle" data-index="2" points="42.665554,-14.997 29.677771,7.4985 55.653336,7.4985" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.617026" opacity="0.207199" transform="rotate(150, 42.665553744882345, 0)"/>
+  <circle id="s1509338659-circle-3" data-accent-id="bleed-3" data-strategy="bleed" data-role="support" data-shape="circle" data-index="3" cx="908.421776" cy="800" r="17.737262" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.851826" opacity="0.351769" transform="rotate(216, 908.4217756055295, 800)"/>
+  <rect id="s1509338659-rectangle-4" data-accent-id="bleed-4" data-strategy="bleed" data-role="support" data-shape="line" data-index="4" x="-10.684119" y="412.374502" width="21.368238" height="1.824104" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.824104" opacity="0.339191" transform="rotate(140, 0, 413.28655425459146)"/>
 </svg>

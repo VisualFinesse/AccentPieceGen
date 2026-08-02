@@ -10,11 +10,16 @@ export function applyVocabulary(
     return { elements, metrics };
   }
 
-  const nextElements = elements.map((element) => {
-    if (!vocabulary.colorTokens || vocabulary.colorTokens.length === 0) {
+  const tokens = vocabulary.colorTokens;
+
+  // Vocabulary colour tokens constrain the palette rather than replacing it
+  // with a single colour: each element is assigned a token deterministically by
+  // its position, so a multi-token vocabulary produces a varied composition.
+  const nextElements = elements.map((element, index) => {
+    if (!tokens || tokens.length === 0) {
       return element;
     }
-    const color = vocabulary.colorTokens[0];
+    const color = tokens[index % tokens.length];
     return {
       ...element,
       style: {
