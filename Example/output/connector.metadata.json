@@ -1,0 +1,384 @@
+{
+  "seed": "4242:connector",
+  "strategy": "connector",
+  "elements": [
+    {
+      "id": "connector-0",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "triangle",
+      "transform": {
+        "x": 180,
+        "y": 197.98448968678716,
+        "rotation": 3,
+        "scale": 0.7995191244408488
+      },
+      "bbox": {
+        "x": 169.86803270946257,
+        "y": 187.85252239624973,
+        "width": 20.263934581074864,
+        "height": 20.263934581074864
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.37536199437920004,
+        "strokeWidth": 1.6604290227405727
+      },
+      "relationshipHints": {
+        "linkedTo": [
+          "connector-1"
+        ],
+        "sequenceIndex": 0,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-1",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "rect",
+      "transform": {
+        "x": 273.3333333333333,
+        "y": 216.98186123122773,
+        "rotation": 7,
+        "scale": 1.4243995123542845
+      },
+      "bbox": {
+        "x": 267.555822756219,
+        "y": 211.20435065411343,
+        "width": 11.555021154228598,
+        "height": 11.555021154228598
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.2072807769337669,
+        "strokeWidth": 1.0676066535525024
+      },
+      "relationshipHints": {
+        "anchorId": "connector-0",
+        "linkedTo": [
+          "connector-2"
+        ],
+        "sequenceIndex": 1,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-2",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "rect",
+      "transform": {
+        "x": 366.66666666666663,
+        "y": 284.1522836561005,
+        "rotation": 353,
+        "scale": 1.2883417177945375
+      },
+      "bbox": {
+        "x": 357.5221407184532,
+        "y": 275.0077577078871,
+        "width": 18.289051896426827,
+        "height": 18.289051896426827
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.2730395660782233,
+        "strokeWidth": 2.7996344859711826
+      },
+      "relationshipHints": {
+        "anchorId": "connector-1",
+        "linkedTo": [
+          "connector-3"
+        ],
+        "sequenceIndex": 2,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-3",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "triangle",
+      "transform": {
+        "x": 459.99999999999994,
+        "y": 322.5958851352334,
+        "rotation": 286,
+        "scale": 1.0637848391197622
+      },
+      "bbox": {
+        "x": 452.62909864145325,
+        "y": 315.2249837766867,
+        "width": 14.741802717093378,
+        "height": 14.741802717093378
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.15356544768903405,
+        "strokeWidth": 2.697031471412629
+      },
+      "relationshipHints": {
+        "anchorId": "connector-2",
+        "linkedTo": [
+          "connector-4"
+        ],
+        "sequenceIndex": 3,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-4",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "triangle",
+      "transform": {
+        "x": 553.3333333333333,
+        "y": 404.61689540495473,
+        "rotation": 158,
+        "scale": 0.9099691221490502
+      },
+      "bbox": {
+        "x": 546.701394019726,
+        "y": 397.98495609134744,
+        "width": 13.26387862721458,
+        "height": 13.26387862721458
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.15695225568953902,
+        "strokeWidth": 1.746923006605357
+      },
+      "relationshipHints": {
+        "anchorId": "connector-3",
+        "linkedTo": [
+          "connector-5"
+        ],
+        "sequenceIndex": 4,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-5",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "circle",
+      "transform": {
+        "x": 646.6666666666666,
+        "y": 406.2548957640926,
+        "rotation": 131,
+        "scale": 1.300572678912431
+      },
+      "bbox": {
+        "x": 629.329044171997,
+        "y": 388.917273269423,
+        "width": 34.67524498933926,
+        "height": 34.67524498933926
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.28779650954995306,
+        "strokeWidth": 2.7744471835903823
+      },
+      "relationshipHints": {
+        "anchorId": "connector-4",
+        "linkedTo": [
+          "connector-6"
+        ],
+        "sequenceIndex": 5,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-6",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "line",
+      "transform": {
+        "x": 739.9999999999999,
+        "y": 446.8160690739751,
+        "rotation": 157,
+        "scale": 1.0857232064008713
+      },
+      "bbox": {
+        "x": 732.3576206162105,
+        "y": 439.1736896901857,
+        "width": 15.28475876757875,
+        "height": 15.28475876757875
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.13528335178736597,
+        "strokeWidth": 1.2591610397212207
+      },
+      "relationshipHints": {
+        "anchorId": "connector-5",
+        "linkedTo": [
+          "connector-7"
+        ],
+        "sequenceIndex": 6,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-7",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "line",
+      "transform": {
+        "x": 833.3333333333333,
+        "y": 513.4044497584304,
+        "rotation": 168,
+        "scale": 1.0383847053162754
+      },
+      "bbox": {
+        "x": 826.0659834445298,
+        "y": 506.1370998696269,
+        "width": 14.534699777606875,
+        "height": 14.534699777606875
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.2800224854657426,
+        "strokeWidth": 2.2764468076638877
+      },
+      "relationshipHints": {
+        "anchorId": "connector-6",
+        "linkedTo": [
+          "connector-8"
+        ],
+        "sequenceIndex": 7,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-8",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "circle",
+      "transform": {
+        "x": 926.6666666666665,
+        "y": 550.4531738037865,
+        "rotation": 102,
+        "scale": 0.885119198821485
+      },
+      "bbox": {
+        "x": 916.0315156983365,
+        "y": 539.8180228354565,
+        "width": 21.270301936659962,
+        "height": 21.270301936659962
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.4196341116959229,
+        "strokeWidth": 1.563918165396899
+      },
+      "relationshipHints": {
+        "anchorId": "connector-7",
+        "linkedTo": [
+          "connector-9"
+        ],
+        "sequenceIndex": 8,
+        "groupId": "connector"
+      }
+    },
+    {
+      "id": "connector-9",
+      "strategy": "connector",
+      "role": "bridge",
+      "shape": "rect",
+      "transform": {
+        "x": 1020,
+        "y": 614.2557287588716,
+        "rotation": 136,
+        "scale": 1.0712234512902796
+      },
+      "bbox": {
+        "x": 1002.6828577432316,
+        "y": 596.9385865021031,
+        "width": 34.63428451353684,
+        "height": 34.63428451353684
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.21308486713562158,
+        "strokeWidth": 2.71282648621127
+      },
+      "relationshipHints": {
+        "anchorId": "connector-8",
+        "sequenceIndex": 9,
+        "groupId": "connector"
+      }
+    }
+  ],
+  "metrics": {
+    "maxOpacity": 0.4196341116959229,
+    "perElementFootprint": [
+      {
+        "elementId": "connector-0",
+        "ratio": 0.0004277365049021685
+      },
+      {
+        "elementId": "connector-1",
+        "ratio": 0.000139081785286115
+      },
+      {
+        "elementId": "connector-2",
+        "ratio": 0.00034842647840645176
+      },
+      {
+        "elementId": "connector-3",
+        "ratio": 0.00022637577848927263
+      },
+      {
+        "elementId": "connector-4",
+        "ratio": 0.00018326091274737473
+      },
+      {
+        "elementId": "connector-5",
+        "ratio": 0.0012524714740319767
+      },
+      {
+        "elementId": "connector-6",
+        "ratio": 0.00024335817769070365
+      },
+      {
+        "elementId": "connector-7",
+        "ratio": 0.00022005989335954724
+      },
+      {
+        "elementId": "connector-8",
+        "ratio": 0.00047127681716320886
+      },
+      {
+        "elementId": "connector-9",
+        "ratio": 0.0012495142330881436
+      }
+    ],
+    "combinedFootprintRatio": 0.0047615620551649624,
+    "vocabularyRefs": {
+      "colorTokens": [
+        "#5BC0BE"
+      ],
+      "edgeTreatment": "soft",
+      "shapeLanguage": [
+        "rounded",
+        "geometric"
+      ],
+      "rhythmDensity": "{\"spacing\":\"balanced\",\"repetition\":3}"
+    }
+  },
+  "compliance": {
+    "subordinate": true,
+    "strategyValid": true,
+    "vocabularyValid": true
+  }
+}

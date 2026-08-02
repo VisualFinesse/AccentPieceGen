@@ -1,0 +1,384 @@
+{
+  "seed": "4242:cluster",
+  "strategy": "cluster",
+  "elements": [
+    {
+      "id": "cluster-0",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "line",
+      "transform": {
+        "x": 763.2249280689284,
+        "y": 400,
+        "rotation": 194,
+        "scale": 1.0337178015033714
+      },
+      "bbox": {
+        "x": 751.763790810015,
+        "y": 388.53886274108663,
+        "width": 22.922274517826736,
+        "height": 22.922274517826736
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.3863252122700214,
+        "strokeWidth": 1.134929010644555
+      },
+      "relationshipHints": {
+        "linkedTo": [
+          "cluster-1"
+        ],
+        "sequenceIndex": 0,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-1",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "line",
+      "transform": {
+        "x": 733.7340877173447,
+        "y": 497.1635021706503,
+        "rotation": 145,
+        "scale": 1.1256235495093279
+      },
+      "bbox": {
+        "x": 719.4399001906604,
+        "y": 482.86931464396605,
+        "width": 28.58837505336851,
+        "height": 28.58837505336851
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.13399464067071676,
+        "strokeWidth": 2.2421279828995466
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-0",
+        "linkedTo": [
+          "cluster-2"
+        ],
+        "sequenceIndex": 1,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-2",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "triangle",
+      "transform": {
+        "x": 653.1359952384024,
+        "y": 563.5357777766537,
+        "rotation": 37,
+        "scale": 1.0267688489402644
+      },
+      "bbox": {
+        "x": 645.3568861799664,
+        "y": 555.7566687182177,
+        "width": 15.558218116872013,
+        "height": 15.558218116872013
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.29721028961241247,
+        "strokeWidth": 2.587555395439267
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-1",
+        "linkedTo": [
+          "cluster-3"
+        ],
+        "sequenceIndex": 2,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-3",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "circle",
+      "transform": {
+        "x": 554.8522676688992,
+        "y": 538.9504325362237,
+        "rotation": 341,
+        "scale": 0.9169990328955464
+      },
+      "bbox": {
+        "x": 539.2600791173429,
+        "y": 523.3582439846674,
+        "width": 31.184377103112638,
+        "height": 31.184377103112638
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.25743559140712025,
+        "strokeWidth": 1.6460838373750448
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-2",
+        "linkedTo": [
+          "cluster-4"
+        ],
+        "sequenceIndex": 3,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-4",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "circle",
+      "transform": {
+        "x": 466.441190481264,
+        "y": 497.03615510512896,
+        "rotation": 329,
+        "scale": 0.8249600936542265
+      },
+      "bbox": {
+        "x": 458.2653034614249,
+        "y": 488.8602680852898,
+        "width": 16.351774039678276,
+        "height": 16.351774039678276
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.19046381235122678,
+        "strokeWidth": 1.3385087493807077
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-3",
+        "linkedTo": [
+          "cluster-5"
+        ],
+        "sequenceIndex": 4,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-5",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "triangle",
+      "transform": {
+        "x": 442.5324203716591,
+        "y": 400,
+        "rotation": 272,
+        "scale": 1.039719776425045
+      },
+      "bbox": {
+        "x": 436.27600245317444,
+        "y": 393.74358208151534,
+        "width": 12.512835836969316,
+        "height": 12.512835836969316
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.3849727402254939,
+        "strokeWidth": 2.301079673692584
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-4",
+        "linkedTo": [
+          "cluster-6"
+        ],
+        "sequenceIndex": 5,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-6",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "rect",
+      "transform": {
+        "x": 481.81248414030335,
+        "y": 314.13174344862233,
+        "rotation": 335,
+        "scale": 1.4442636730964296
+      },
+      "bbox": {
+        "x": 468.88865887120403,
+        "y": 301.207918179523,
+        "width": 25.84765053819865,
+        "height": 25.84765053819865
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.35482937179505825,
+        "strokeWidth": 2.780031504109502
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-5",
+        "linkedTo": [
+          "cluster-7"
+        ],
+        "sequenceIndex": 6,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-7",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "triangle",
+      "transform": {
+        "x": 547.6502811949115,
+        "y": 238.88413225782537,
+        "rotation": 130,
+        "scale": 1.2708663159864955
+      },
+      "bbox": {
+        "x": 539.3757194102157,
+        "y": 230.60957047312954,
+        "width": 16.549123569391668,
+        "height": 16.549123569391668
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.14514460030943155,
+        "strokeWidth": 2.1511157359927893
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-6",
+        "linkedTo": [
+          "cluster-8"
+        ],
+        "sequenceIndex": 7,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-8",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "circle",
+      "transform": {
+        "x": 652.2444551084651,
+        "y": 239.2081006039853,
+        "rotation": 352,
+        "scale": 0.7783372715930454
+      },
+      "bbox": {
+        "x": 645.627888113772,
+        "y": 232.59153360929216,
+        "width": 13.23313398938626,
+        "height": 13.23313398938626
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.23207790300250053,
+        "strokeWidth": 1.0641317162662745
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-7",
+        "linkedTo": [
+          "cluster-9"
+        ],
+        "sequenceIndex": 8,
+        "groupId": "cluster"
+      }
+    },
+    {
+      "id": "cluster-9",
+      "strategy": "cluster",
+      "role": "support",
+      "shape": "rect",
+      "transform": {
+        "x": 735.6792476173629,
+        "y": 301.42325643821573,
+        "rotation": 32,
+        "scale": 1.1011422343435697
+      },
+      "bbox": {
+        "x": 728.4424022474465,
+        "y": 294.1864110682993,
+        "width": 14.473690739832819,
+        "height": 14.473690739832819
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.3163920285925269,
+        "strokeWidth": 2.2124578934162855
+      },
+      "relationshipHints": {
+        "anchorId": "cluster-8",
+        "sequenceIndex": 9,
+        "groupId": "cluster"
+      }
+    }
+  ],
+  "metrics": {
+    "maxOpacity": 0.3863252122700214,
+    "perElementFootprint": [
+      {
+        "elementId": "cluster-0",
+        "ratio": 0.0005473236136152176
+      },
+      {
+        "elementId": "cluster-1",
+        "ratio": 0.0008513491543667322
+      },
+      {
+        "elementId": "cluster-2",
+        "ratio": 0.0002521439072626714
+      },
+      {
+        "elementId": "cluster-3",
+        "ratio": 0.0010129847659470165
+      },
+      {
+        "elementId": "cluster-4",
+        "ratio": 0.00027852136900489207
+      },
+      {
+        "elementId": "cluster-5",
+        "ratio": 0.00016309485487806625
+      },
+      {
+        "elementId": "cluster-6",
+        "ratio": 0.0006959385816092094
+      },
+      {
+        "elementId": "cluster-7",
+        "ratio": 0.0002852848863697863
+      },
+      {
+        "elementId": "cluster-8",
+        "ratio": 0.00018241232831359367
+      },
+      {
+        "elementId": "cluster-9",
+        "ratio": 0.00021821637878366903
+      }
+    ],
+    "combinedFootprintRatio": 0.004487269840150855,
+    "vocabularyRefs": {
+      "colorTokens": [
+        "#5BC0BE"
+      ],
+      "edgeTreatment": "soft",
+      "shapeLanguage": [
+        "rounded",
+        "geometric"
+      ],
+      "rhythmDensity": "{\"spacing\":\"balanced\",\"repetition\":3}"
+    }
+  },
+  "compliance": {
+    "subordinate": true,
+    "strategyValid": true,
+    "vocabularyValid": true
+  }
+}

@@ -1,0 +1,3 @@
+# Plan Prompt
+
+foster-accents is a TypeScript package that generates deterministic accent pieces — the supporting design elements that make a composition pop without overpowering it. It depends solely on foster-ts-shapes, takes a seed and an AccentConfig specifying a strategy (cluster, scatter, connector, bleed, or echo), shape pool, style constraints, and optional design vocabulary inherited from the broader composition, then returns an SVG string plus structured metadata for every placed element including its role and relationship hints, enabling a future animator to bring accents to life without re-parsing the SVG. Built with the same tech stack as foster-ts-shapes: TypeScript strict, ESM-only, tsc, Vitest, zero additional runtime dependencies.

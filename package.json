@@ -1,5 +1,25 @@
 {
+  "name": "foster-accents",
+  "version": "0.1.0",
+  "description": "Deterministic accent piece generation for supporting composition elements.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "tsc --noEmit"
+  },
   "dependencies": {
     "foster-ts-shapes": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
   }
 }

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<polygon points="0,-10.13 10.13,10.13 -10.13,10.13" transform="translate(180 197.98) rotate(3) scale(0.8)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.66" opacity="0.38" />
+<rect x="-5.78" y="-5.78" width="11.56" height="11.56" transform="translate(273.33 216.98) rotate(7) scale(1.42)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.07" opacity="0.21" />
+<rect x="-9.14" y="-9.14" width="18.29" height="18.29" transform="translate(366.67 284.15) rotate(353) scale(1.29)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.8" opacity="0.27" />
+<polygon points="0,-7.37 7.37,7.37 -7.37,7.37" transform="translate(460 322.6) rotate(286) scale(1.06)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.7" opacity="0.15" />
+<polygon points="0,-6.63 6.63,6.63 -6.63,6.63" transform="translate(553.33 404.62) rotate(158) scale(0.91)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.75" opacity="0.16" />
+<circle cx="0" cy="0" r="17.34" transform="translate(646.67 406.25) rotate(131) scale(1.3)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.77" opacity="0.29" />
+<line x1="-7.64" y1="0" x2="7.64" y2="0" transform="translate(740 446.82) rotate(157) scale(1.09)" stroke="#5BC0BE" stroke-width="1.26" opacity="0.14" />
+<line x1="-7.27" y1="0" x2="7.27" y2="0" transform="translate(833.33 513.4) rotate(168) scale(1.04)" stroke="#5BC0BE" stroke-width="2.28" opacity="0.28" />
+<circle cx="0" cy="0" r="10.64" transform="translate(926.67 550.45) rotate(102) scale(0.89)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.56" opacity="0.42" />
+<rect x="-17.32" y="-17.32" width="34.63" height="34.63" transform="translate(1020 614.26) rotate(136) scale(1.07)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.71" opacity="0.21" />
+</svg>

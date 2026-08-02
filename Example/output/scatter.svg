@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<line x1="-17.4" y1="0" x2="17.4" y2="0" transform="translate(703.36 312.38) rotate(225) scale(1.09)" stroke="#5BC0BE" stroke-width="1.48" opacity="0.35" />
+<line x1="-16.79" y1="0" x2="16.79" y2="0" transform="translate(1090.76 437.94) rotate(227) scale(1.29)" stroke="#5BC0BE" stroke-width="1.07" opacity="0.21" />
+<rect x="-13.19" y="-13.19" width="26.39" height="26.39" transform="translate(326.42 436.84) rotate(286) scale(1.31)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.17" opacity="0.21" />
+<rect x="-15.61" y="-15.61" width="31.21" height="31.21" transform="translate(663.78 31.94) rotate(265) scale(1.3)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.27" opacity="0.41" />
+<circle cx="0" cy="0" r="9.02" transform="translate(580.34 491.22) rotate(359) scale(1.24)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.42" opacity="0.42" />
+<rect x="-15.63" y="-15.63" width="31.26" height="31.26" transform="translate(324.93 24.71) rotate(19) scale(1.23)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.94" opacity="0.2" />
+<rect x="-7.51" y="-7.51" width="15.02" height="15.02" transform="translate(747.59 273.21) rotate(139) scale(1.04)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="2.51" opacity="0.39" />
+<circle cx="0" cy="0" r="10.93" transform="translate(618.16 461.05) rotate(116) scale(1.22)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.73" opacity="0.25" />
+<rect x="-16.84" y="-16.84" width="33.67" height="33.67" transform="translate(282.79 599.13) rotate(356) scale(1.05)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.45" opacity="0.37" />
+<polygon points="0,-5.24 5.24,5.24 -5.24,5.24" transform="translate(103.68 64.32) rotate(62) scale(1.06)" fill="#5BC0BE" stroke="#5BC0BE" stroke-width="1.83" opacity="0.36" />
+</svg>

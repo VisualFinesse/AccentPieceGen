@@ -1,0 +1,204 @@
+{
+  "seed": "4242:bleed",
+  "strategy": "bleed",
+  "elements": [
+    {
+      "id": "bleed-0",
+      "strategy": "bleed",
+      "role": "support",
+      "shape": "line",
+      "transform": {
+        "x": 0,
+        "y": 380.8340126648545,
+        "rotation": 221,
+        "scale": 1.4180571502656676
+      },
+      "bbox": {
+        "x": -16.76151186041534,
+        "y": 364.0725008044392,
+        "width": 33.52302372083068,
+        "height": 33.52302372083068
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.2916317258309573,
+        "strokeWidth": 1.0135918399319053
+      },
+      "relationshipHints": {
+        "linkedTo": [
+          "bleed-1"
+        ],
+        "sequenceIndex": 0,
+        "groupId": "bleed"
+      }
+    },
+    {
+      "id": "bleed-1",
+      "strategy": "bleed",
+      "role": "support",
+      "shape": "rect",
+      "transform": {
+        "x": 1200,
+        "y": 171.7994401231408,
+        "rotation": 118,
+        "scale": 1.2939523687236942
+      },
+      "bbox": {
+        "x": 1184.4062130749226,
+        "y": 156.20565319806337,
+        "width": 31.187573850154877,
+        "height": 31.187573850154877
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.34746102861128747,
+        "strokeWidth": 2.9829354314133525
+      },
+      "relationshipHints": {
+        "anchorId": "bleed-0",
+        "linkedTo": [
+          "bleed-2"
+        ],
+        "sequenceIndex": 1,
+        "groupId": "bleed"
+      }
+    },
+    {
+      "id": "bleed-2",
+      "strategy": "bleed",
+      "role": "support",
+      "shape": "triangle",
+      "transform": {
+        "x": 42.665553744882345,
+        "y": 0,
+        "rotation": 150,
+        "scale": 0.8409201149479486
+      },
+      "bbox": {
+        "x": 27.220825428143144,
+        "y": -15.444728316739202,
+        "width": 30.889456633478403,
+        "height": 30.889456633478403
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.20719862583093346,
+        "strokeWidth": 1.6170259034261107
+      },
+      "relationshipHints": {
+        "anchorId": "bleed-1",
+        "linkedTo": [
+          "bleed-3"
+        ],
+        "sequenceIndex": 2,
+        "groupId": "bleed"
+      }
+    },
+    {
+      "id": "bleed-3",
+      "strategy": "bleed",
+      "role": "support",
+      "shape": "circle",
+      "transform": {
+        "x": 908.4217756055295,
+        "y": 800,
+        "rotation": 216,
+        "scale": 1.0908984649577178
+      },
+      "bbox": {
+        "x": 892.1624608561397,
+        "y": 783.7406852506101,
+        "width": 32.518629498779774,
+        "height": 32.518629498779774
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.35176931454800064,
+        "strokeWidth": 2.851825932972133
+      },
+      "relationshipHints": {
+        "anchorId": "bleed-2",
+        "linkedTo": [
+          "bleed-4"
+        ],
+        "sequenceIndex": 3,
+        "groupId": "bleed"
+      }
+    },
+    {
+      "id": "bleed-4",
+      "strategy": "bleed",
+      "role": "support",
+      "shape": "line",
+      "transform": {
+        "x": 0,
+        "y": 413.28655425459146,
+        "rotation": 140,
+        "scale": 0.9415939273894764
+      },
+      "bbox": {
+        "x": -11.346843784675002,
+        "y": 401.93971046991646,
+        "width": 22.693687569350004,
+        "height": 22.693687569350004
+      },
+      "style": {
+        "fill": "#5BC0BE",
+        "stroke": "#5BC0BE",
+        "opacity": 0.33919139767996964,
+        "strokeWidth": 1.8241038611158729
+      },
+      "relationshipHints": {
+        "anchorId": "bleed-3",
+        "sequenceIndex": 4,
+        "groupId": "bleed"
+      }
+    }
+  ],
+  "metrics": {
+    "maxOpacity": 0.35176931454800064,
+    "perElementFootprint": [
+      {
+        "elementId": "bleed-0",
+        "ratio": 0.0011706178326951837
+      },
+      {
+        "elementId": "bleed-1",
+        "ratio": 0.0010131924611029837
+      },
+      {
+        "elementId": "bleed-2",
+        "ratio": 0.000993915136574524
+      },
+      {
+        "elementId": "bleed-3",
+        "ratio": 0.0011015221504988646
+      },
+      {
+        "elementId": "bleed-4",
+        "ratio": 0.0005364619328075739
+      }
+    ],
+    "combinedFootprintRatio": 0.00481570951367913,
+    "vocabularyRefs": {
+      "colorTokens": [
+        "#5BC0BE"
+      ],
+      "edgeTreatment": "soft",
+      "shapeLanguage": [
+        "rounded",
+        "geometric"
+      ],
+      "rhythmDensity": "{\"spacing\":\"balanced\",\"repetition\":3}"
+    }
+  },
+  "compliance": {
+    "subordinate": true,
+    "strategyValid": true,
+    "vocabularyValid": true
+  }
+}
