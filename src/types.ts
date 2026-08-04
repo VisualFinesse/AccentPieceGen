@@ -53,6 +53,12 @@ export interface AccentConfig {
   shapeConstraints: ShapeConstraints;
   styleConstraints: StyleConstraints;
   vocabulary?: DesignVocabulary;
+  /**
+   * Namespace for every SVG id this accent emits. Forwarded to foster-ts-shapes.
+   * Required when composing several generator outputs into one document —
+   * without it, two pieces sharing a seed emit colliding ids.
+   */
+  idPrefix?: string;
 }
 
 export interface AccentElement {

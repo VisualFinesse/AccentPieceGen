@@ -47,6 +47,7 @@ export function generateAccent(config: AccentConfig): AccentResult {
   const input: GeneratorInput = {
     seed: typeof config.seed === "number" ? config.seed : seedToU32(config.seed),
     canvas: config.canvas,
+    ...(config.idPrefix !== undefined ? { idPrefix: config.idPrefix } : {}),
     shapes: elements.map(toFosterShape),
   };
   const { svg } = generate(input);
