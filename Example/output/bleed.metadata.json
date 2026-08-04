@@ -6,24 +6,24 @@
       "id": "bleed-0",
       "strategy": "bleed",
       "role": "support",
-      "shape": "line",
+      "shape": "rect",
       "transform": {
         "x": 0,
-        "y": 380.8340126648545,
-        "rotation": 221,
-        "scale": 1.4180571502656676
+        "y": 608.3942860364914,
+        "rotation": 148,
+        "scale": 0.9068554026307538
       },
       "bbox": {
-        "x": -16.76151186041534,
-        "y": 364.0725008044392,
-        "width": 33.52302372083068,
-        "height": 33.52302372083068
+        "x": -12.927063123090193,
+        "y": 595.4672229134012,
+        "width": 25.854126246180385,
+        "height": 25.854126246180385
       },
       "style": {
         "fill": "#5BC0BE",
         "stroke": "#5BC0BE",
-        "opacity": 0.2916317258309573,
-        "strokeWidth": 1.0135918399319053
+        "opacity": 0.18923065062146632,
+        "strokeWidth": 2.7763064936734736
       },
       "relationshipHints": {
         "linkedTo": [
@@ -37,24 +37,24 @@
       "id": "bleed-1",
       "strategy": "bleed",
       "role": "support",
-      "shape": "rect",
+      "shape": "oval",
       "transform": {
         "x": 1200,
-        "y": 171.7994401231408,
-        "rotation": 118,
-        "scale": 1.2939523687236942
+        "y": 415.40711373090744,
+        "rotation": 288,
+        "scale": 1.1171390876406804
       },
       "bbox": {
-        "x": 1184.4062130749226,
-        "y": 156.20565319806337,
-        "width": 31.187573850154877,
-        "height": 31.187573850154877
+        "x": 1186.6338935990352,
+        "y": 402.04100732994266,
+        "width": 26.732212801929563,
+        "height": 26.732212801929563
       },
       "style": {
-        "fill": "#5BC0BE",
-        "stroke": "#5BC0BE",
-        "opacity": 0.34746102861128747,
-        "strokeWidth": 2.9829354314133525
+        "fill": "#3A506B",
+        "stroke": "#3A506B",
+        "opacity": 0.2410114964051172,
+        "strokeWidth": 1.9784162216819823
       },
       "relationshipHints": {
         "anchorId": "bleed-0",
@@ -69,24 +69,24 @@
       "id": "bleed-2",
       "strategy": "bleed",
       "role": "support",
-      "shape": "triangle",
+      "shape": "blob",
       "transform": {
-        "x": 42.665553744882345,
+        "x": 440.11868834495544,
         "y": 0,
-        "rotation": 150,
-        "scale": 0.8409201149479486
+        "rotation": 14,
+        "scale": 1.3699467378901318
       },
       "bbox": {
-        "x": 27.220825428143144,
-        "y": -15.444728316739202,
-        "width": 30.889456633478403,
-        "height": 30.889456633478403
+        "x": 425.9861996725667,
+        "y": -14.132488672388718,
+        "width": 28.264977344777435,
+        "height": 28.264977344777435
       },
       "style": {
-        "fill": "#5BC0BE",
-        "stroke": "#5BC0BE",
-        "opacity": 0.20719862583093346,
-        "strokeWidth": 1.6170259034261107
+        "fill": "#9AD5D3",
+        "stroke": "#9AD5D3",
+        "opacity": 0.29630040335934604,
+        "strokeWidth": 1.7225001365877688
       },
       "relationshipHints": {
         "anchorId": "bleed-1",
@@ -101,24 +101,24 @@
       "id": "bleed-3",
       "strategy": "bleed",
       "role": "support",
-      "shape": "circle",
+      "shape": "blob",
       "transform": {
-        "x": 908.4217756055295,
+        "x": 7.193820923566818,
         "y": 800,
-        "rotation": 216,
-        "scale": 1.0908984649577178
+        "rotation": 235,
+        "scale": 1.306318678543903
       },
       "bbox": {
-        "x": 892.1624608561397,
-        "y": 783.7406852506101,
-        "width": 32.518629498779774,
-        "height": 32.518629498779774
+        "x": -8.401768057374284,
+        "y": 784.4044110190589,
+        "width": 31.191177961882204,
+        "height": 31.191177961882204
       },
       "style": {
         "fill": "#5BC0BE",
         "stroke": "#5BC0BE",
-        "opacity": 0.35176931454800064,
-        "strokeWidth": 2.851825932972133
+        "opacity": 0.3560272039426491,
+        "strokeWidth": 1.7345447191037238
       },
       "relationshipHints": {
         "anchorId": "bleed-2",
@@ -133,24 +133,24 @@
       "id": "bleed-4",
       "strategy": "bleed",
       "role": "support",
-      "shape": "line",
+      "shape": "rect",
       "transform": {
         "x": 0,
-        "y": 413.28655425459146,
-        "rotation": 140,
-        "scale": 0.9415939273894764
+        "y": 208.28082859516144,
+        "rotation": 354,
+        "scale": 0.7993356400402263
       },
       "bbox": {
-        "x": -11.346843784675002,
-        "y": 401.93971046991646,
-        "width": 22.693687569350004,
-        "height": 22.693687569350004
+        "x": -5.569915764732286,
+        "y": 202.71091283042915,
+        "width": 11.139831529464573,
+        "height": 11.139831529464573
       },
       "style": {
-        "fill": "#5BC0BE",
-        "stroke": "#5BC0BE",
-        "opacity": 0.33919139767996964,
-        "strokeWidth": 1.8241038611158729
+        "fill": "#3A506B",
+        "stroke": "#3A506B",
+        "opacity": 0.18837636928539722,
+        "strokeWidth": 1.2221038327552378
       },
       "relationshipHints": {
         "anchorId": "bleed-3",
@@ -160,33 +160,35 @@
     }
   ],
   "metrics": {
-    "maxOpacity": 0.35176931454800064,
+    "maxOpacity": 0.3560272039426491,
     "perElementFootprint": [
       {
         "elementId": "bleed-0",
-        "ratio": 0.0011706178326951837
+        "ratio": 0.0006962873374514933
       },
       {
         "elementId": "bleed-1",
-        "ratio": 0.0010131924611029837
+        "ratio": 0.0007443866680079654
       },
       {
         "elementId": "bleed-2",
-        "ratio": 0.000993915136574524
+        "ratio": 0.0008321968169799808
       },
       {
         "elementId": "bleed-3",
-        "ratio": 0.0011015221504988646
+        "ratio": 0.001013426648593548
       },
       {
         "elementId": "bleed-4",
-        "ratio": 0.0005364619328075739
+        "ratio": 0.00012926650677588854
       }
     ],
-    "combinedFootprintRatio": 0.00481570951367913,
+    "combinedFootprintRatio": 0.003415563977808876,
     "vocabularyRefs": {
       "colorTokens": [
-        "#5BC0BE"
+        "#5BC0BE",
+        "#3A506B",
+        "#9AD5D3"
       ],
       "edgeTreatment": "soft",
       "shapeLanguage": [
